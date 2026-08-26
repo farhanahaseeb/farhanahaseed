@@ -14,7 +14,6 @@ My MPhil research focused on metric-degree sequences and associated polynomials 
 - Queueing Theory
 - Numerical Analysis and Simulation
 - Optimisation and Decision Making
-- Markov Chains and Markov Decision Processes
 - Scientific Computing
 
 ## 💻 Computational Tools
